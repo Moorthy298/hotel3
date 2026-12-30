@@ -1,0 +1,101 @@
+﻿@import "tailwindcss";
+
+:root {
+  --brand-primary: #FF6B35;
+  --brand-primary-hover: #E55A28;
+  --brand-primary-soft: #FFF1EB;
+  --brand-secondary: #FFD166;
+  --brand-secondary-hover: #F5C249;
+  --brand-secondary-soft: #FFF8E6;
+  --brand-accent: #118AB2;
+  --brand-accent-hover: #0E7496;
+  --brand-accent-soft: #E8F6FA;
+  --brand-success: #06D6A0;
+  --brand-success-hover: #05B889;
+  --brand-success-soft: #E6FBF5;
+  --brand-bg: #F8F9FA;
+  --brand-surface: #FFFFFF;
+  --brand-surface-soft: #F1F3F5;
+  --brand-ink: #1E293B;
+  --brand-muted: #64748B;
+  --brand-border: #E2E8F0;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-hover: var(--brand-primary-hover);
+  --color-brand-primary-soft: var(--brand-primary-soft);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-secondary-hover: var(--brand-secondary-hover);
+  --color-brand-secondary-soft: var(--brand-secondary-soft);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-hover: var(--brand-accent-hover);
+  --color-brand-accent-soft: var(--brand-accent-soft);
+  --color-brand-success: var(--brand-success);
+  --color-brand-success-hover: var(--brand-success-hover);
+  --color-brand-success-soft: var(--brand-success-soft);
+  --color-brand-bg: var(--brand-bg);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-surface-soft: var(--brand-surface-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-border: var(--brand-border);
+}
+
+@layer base {
+  body {
+    background-color: var(--brand-bg);
+    color: var(--brand-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle custom scrollbars for table & menu panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@media print {
+  @page {
+    size: 80mm auto;
+    margin: 4mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .thermal-receipt-sheet {
+    width: 72mm !important;
+    max-width: 72mm !important;
+    margin: 0 auto !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+}
